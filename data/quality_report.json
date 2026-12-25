@@ -3,159 +3,154 @@
   "available": true,
   "indexes": {
    "HNXINDEX": {
-    "curr": 245.72,
-    "delta_vs_ref_pct": 0.0,
-    "last_close": 245.72,
-    "on_board": true,
-    "ref": 245.72,
-    "session": "99"
+    "on_board": false
    },
    "UPCOMINDEX": {
-    "curr": 119.49,
-    "delta_vs_ref_pct": -0.599,
-    "last_close": 119.49,
+    "curr": 119.79,
+    "delta_vs_ref_pct": 0.251,
+    "last_close": 119.79,
     "on_board": true,
-    "ref": 120.21,
+    "ref": 119.49,
     "session": "99"
    },
    "VN100": {
-    "curr": 1583.1,
-    "delta_vs_ref_pct": -2.267,
-    "last_close": 1583.1,
+    "curr": 1588.08,
+    "delta_vs_ref_pct": 0.315,
+    "last_close": 1588.08,
     "on_board": true,
-    "ref": 1619.82,
+    "ref": 1583.1,
     "session": "99"
    },
    "VN30": {
-    "curr": 1661.39,
-    "delta_vs_ref_pct": -2.287,
-    "last_close": 1661.39,
+    "curr": 1667.97,
+    "delta_vs_ref_pct": 0.396,
+    "last_close": 1667.97,
     "on_board": true,
-    "ref": 1700.28,
+    "ref": 1661.39,
     "session": "99"
    },
    "VNALL": {
-    "curr": 1562.79,
-    "delta_vs_ref_pct": -2.239,
-    "last_close": 1562.79,
+    "curr": 1567.48,
+    "delta_vs_ref_pct": 0.3,
+    "last_close": 1567.48,
     "on_board": true,
-    "ref": 1598.59,
+    "ref": 1562.79,
     "session": "99"
    },
    "VNCOND": {
-    "curr": 1702.44,
-    "delta_vs_ref_pct": -3.257,
-    "last_close": 1702.44,
+    "curr": 1702.42,
+    "delta_vs_ref_pct": -0.001,
+    "last_close": 1702.42,
     "on_board": true,
-    "ref": 1759.75,
+    "ref": 1702.44,
     "session": "99"
    },
    "VNCONS": {
-    "curr": 584.52,
-    "delta_vs_ref_pct": -1.574,
-    "last_close": 584.52,
+    "curr": 581.95,
+    "delta_vs_ref_pct": -0.44,
+    "last_close": 581.95,
     "on_board": true,
-    "ref": 593.87,
+    "ref": 584.52,
     "session": "99"
    },
    "VNENE": {
-    "curr": 588.62,
-    "delta_vs_ref_pct": -4.018,
-    "last_close": 588.62,
+    "curr": 591.58,
+    "delta_vs_ref_pct": 0.503,
+    "last_close": 591.58,
     "on_board": true,
-    "ref": 613.26,
+    "ref": 588.62,
     "session": "99"
    },
    "VNFIN": {
-    "curr": 1845.7,
-    "delta_vs_ref_pct": -2.025,
-    "last_close": 1845.7,
+    "curr": 1847.78,
+    "delta_vs_ref_pct": 0.113,
+    "last_close": 1847.78,
     "on_board": true,
-    "ref": 1883.84,
+    "ref": 1845.7,
     "session": "99"
    },
    "VNHEAL": {
-    "curr": 1163.61,
-    "delta_vs_ref_pct": -1.443,
-    "last_close": 1163.61,
+    "curr": 1160.93,
+    "delta_vs_ref_pct": -0.23,
+    "last_close": 1160.93,
     "on_board": true,
-    "ref": 1180.65,
+    "ref": 1163.61,
     "session": "99"
    },
    "VNIND": {
-    "curr": 739.68,
-    "delta_vs_ref_pct": -1.333,
-    "last_close": 739.68,
+    "curr": 742.89,
+    "delta_vs_ref_pct": 0.434,
+    "last_close": 742.89,
     "on_board": true,
-    "ref": 749.67,
+    "ref": 739.68,
     "session": "99"
    },
    "VNINDEX": {
-    "curr": 1571.11,
-    "delta_vs_ref_pct": -2.147,
-    "last_close": 1571.11,
+    "curr": 1573.14,
+    "delta_vs_ref_pct": 0.129,
+    "last_close": 1573.14,
     "on_board": true,
-    "ref": 1605.59,
+    "ref": 1571.11,
     "session": "99"
    },
    "VNIT": {
-    "curr": 2402.71,
-    "delta_vs_ref_pct": -4.068,
-    "last_close": 2402.71,
+    "curr": 2479.75,
+    "delta_vs_ref_pct": 3.206,
+    "last_close": 2479.75,
     "on_board": true,
-    "ref": 2504.6,
+    "ref": 2402.71,
     "session": "99"
    },
    "VNMAT": {
-    "curr": 1648.65,
-    "delta_vs_ref_pct": -3.222,
-    "last_close": 1648.65,
+    "curr": 1659.01,
+    "delta_vs_ref_pct": 0.628,
+    "last_close": 1659.01,
     "on_board": true,
-    "ref": 1703.54,
+    "ref": 1648.65,
     "session": "99"
    },
    "VNMID": {
-    "curr": 1650.85,
-    "delta_vs_ref_pct": -2.55,
-    "last_close": 1650.85,
+    "curr": 1656.42,
+    "delta_vs_ref_pct": 0.337,
+    "last_close": 1656.42,
     "on_board": true,
-    "ref": 1694.05,
+    "ref": 1650.85,
     "session": "99"
    },
    "VNREAL": {
-    "curr": 3006.82,
-    "delta_vs_ref_pct": -2.117,
-    "last_close": 3006.82,
+    "curr": 3018.77,
+    "delta_vs_ref_pct": 0.397,
+    "last_close": 3018.77,
     "on_board": true,
-    "ref": 3071.86,
+    "ref": 3006.82,
     "session": "99"
    },
    "VNSML": {
-    "curr": 1093.16,
-    "delta_vs_ref_pct": -1.712,
-    "last_close": 1093.16,
+    "curr": 1092.95,
+    "delta_vs_ref_pct": -0.019,
+    "last_close": 1092.95,
     "on_board": true,
-    "ref": 1112.2,
+    "ref": 1093.16,
     "session": "99"
    },
    "VNUTI": {
-    "curr": 882.84,
-    "delta_vs_ref_pct": -3.458,
-    "last_close": 882.84,
+    "curr": 893.04,
+    "delta_vs_ref_pct": 1.155,
+    "last_close": 893.04,
     "on_board": true,
-    "ref": 914.46,
+    "ref": 882.84,
     "session": "99"
    }
   }
  },
- "generated_at": "2026-12-24T18:01:17+07:00",
+ "generated_at": "2026-12-25T18:01:16+07:00",
  "issue_count": 0,
  "issue_counts": {},
- "latest_session": "2026-12-24",
+ "latest_session": "2026-12-25",
  "repair_ohlc": true,
  "request_stats": {
-  "challenges": 1,
-  "requests": 19,
+  "challenges": 0,
+  "requests": 18,
   "retries": 0
  },
  "source_host": "https://ysradar.yuanta.com.vn",
@@ -167,10 +162,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 3128,
+   "requested_from": "2026-12-09",
+   "rows": 3129,
    "status": "ok"
   },
   "UPCOMINDEX": {
@@ -179,10 +174,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 3877,
+   "requested_from": "2026-12-09",
+   "rows": 3878,
    "status": "ok"
   },
   "VN100": {
@@ -191,10 +186,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 4232,
+   "requested_from": "2026-12-09",
+   "rows": 4233,
    "status": "ok"
   },
   "VN30": {
@@ -203,10 +198,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 4232,
+   "requested_from": "2026-12-09",
+   "rows": 4233,
    "status": "ok"
   },
   "VNALL": {
@@ -215,10 +210,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 4232,
+   "requested_from": "2026-12-09",
+   "rows": 4233,
    "status": "ok"
   },
   "VNCOND": {
@@ -227,10 +222,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 2725,
+   "requested_from": "2026-12-09",
+   "rows": 2726,
    "status": "ok"
   },
   "VNCONS": {
@@ -239,10 +234,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 2725,
+   "requested_from": "2026-12-09",
+   "rows": 2726,
    "status": "ok"
   },
   "VNENE": {
@@ -251,10 +246,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 2725,
+   "requested_from": "2026-12-09",
+   "rows": 2726,
    "status": "ok"
   },
   "VNFIN": {
@@ -263,10 +258,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 2725,
+   "requested_from": "2026-12-09",
+   "rows": 2726,
    "status": "ok"
   },
   "VNHEAL": {
@@ -275,10 +270,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 2725,
+   "requested_from": "2026-12-09",
+   "rows": 2726,
    "status": "ok"
   },
   "VNIND": {
@@ -287,10 +282,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 2725,
+   "requested_from": "2026-12-09",
+   "rows": 2726,
    "status": "ok"
   },
   "VNINDEX": {
@@ -299,10 +294,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 5717,
+   "requested_from": "2026-12-09",
+   "rows": 5718,
    "status": "ok"
   },
   "VNIT": {
@@ -311,10 +306,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 2591,
+   "requested_from": "2026-12-09",
+   "rows": 2592,
    "status": "ok"
   },
   "VNMAT": {
@@ -323,10 +318,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 2725,
+   "requested_from": "2026-12-09",
+   "rows": 2726,
    "status": "ok"
   },
   "VNMID": {
@@ -335,10 +330,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 4232,
+   "requested_from": "2026-12-09",
+   "rows": 4233,
    "status": "ok"
   },
   "VNREAL": {
@@ -347,10 +342,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 2725,
+   "requested_from": "2026-12-09",
+   "rows": 2726,
    "status": "ok"
   },
   "VNSML": {
@@ -359,10 +354,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 4232,
+   "requested_from": "2026-12-09",
+   "rows": 4233,
    "status": "ok"
   },
   "VNUTI": {
@@ -371,10 +366,10 @@
     "counts": {},
     "samples": {}
    },
-   "latest": "2026-12-24",
+   "latest": "2026-12-25",
    "new_bars": 1,
-   "requested_from": "2026-12-08",
-   "rows": 2723,
+   "requested_from": "2026-12-09",
+   "rows": 2724,
    "status": "ok"
   }
  }
